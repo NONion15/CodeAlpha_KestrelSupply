@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <radialGradient id="bg2" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#f5f7f9"/>
+      <stop offset="100%" stop-color="#e8ecf0"/>
+    </radialGradient>
+    <linearGradient id="glaze" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4e6378"/>
+      <stop offset="28%" stop-color="#7c93aa"/>
+      <stop offset="56%" stop-color="#627990"/>
+      <stop offset="100%" stop-color="#3c4f63"/>
+    </linearGradient>
+    <linearGradient id="clay" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#b5a594"/>
+      <stop offset="32%" stop-color="#d8cbbd"/>
+      <stop offset="72%" stop-color="#c3b3a2"/>
+      <stop offset="100%" stop-color="#968574"/>
+    </linearGradient>
+    <linearGradient id="inside" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3e5062"/>
+      <stop offset="65%" stop-color="#60768b"/>
+      <stop offset="100%" stop-color="#7f96ac"/>
+    </linearGradient>
+    <filter id="sh2" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="15"/>
+    </filter>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg2)"/>
+  <ellipse cx="400" cy="600" rx="145" ry="22" fill="#18202a" opacity="0.16" filter="url(#sh2)"/>
+  <path d="M274 510 L286 574 C290 594, 510 594, 514 574 L526 510 Z" fill="url(#clay)"/>
+  <path d="M254 258 L274 514 C314 532, 486 532, 526 514 L546 258 Z" fill="url(#glaze)"/>
+  <path d="M304 282 L316 510 L344 516 L336 284 Z" fill="#ffffff" opacity="0.14"/>
+  <path d="M274 514 C320 532, 480 532, 526 514" fill="none" stroke="#9ab0c4" stroke-width="2" opacity="0.45"/>
+  <ellipse cx="400" cy="258" rx="146" ry="28" fill="#89a0b6"/>
+  <ellipse cx="400" cy="258" rx="135" ry="22" fill="url(#inside)"/>
+</svg>

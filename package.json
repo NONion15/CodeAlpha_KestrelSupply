@@ -1,0 +1,28 @@
+{
+  "name": "codealpha-kestrel-supply",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Kestrel Supply — Full-stack e-commerce storefront (HTML, CSS, vanilla JS, Express.js, PostgreSQL)",
+  "scripts": {
+    "db": "node src/db/local-db.mjs",
+    "db:migrate": "node src/db/migrate.mjs",
+    "db:seed": "node src/db/seed.mjs",
+    "setup:local": "node src/db/migrate.mjs && node src/db/seed.mjs",
+    "start": "node src/server.mjs",
+    "dev": "node --watch src/server.mjs",
+    "test": "node --test tests/api.test.mjs"
+  },
+  "dependencies": {
+    "dotenv": "^17.0.0",
+    "express": "^5.1.0",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.1.0",
+    "pg": "^8.16.0",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "embedded-postgres": "19.0.0-beta.20",
+    "supertest": "^7.1.0"
+  }
+}

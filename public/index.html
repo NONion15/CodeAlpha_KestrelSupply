@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kestrel Supply — Architectural Desk &amp; Carry Objects</title>
+    <meta
+      name="description"
+      content="Precision desk tools, small-batch ceramics, weatherproof carry, and architectural lighting."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="/" class="brand" data-nav="/">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-name">Kestrel Supply</span>
+        </a>
+
+        <nav class="primary-nav" aria-label="Primary">
+          <a href="/" class="nav-link" data-nav="/">Catalog</a>
+          <a href="/orders" class="nav-link" data-nav="/orders">Orders</a>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" id="account-btn" class="btn btn-ghost">
+            Sign in
+          </button>
+          <button
+            type="button"
+            id="cart-btn"
+            class="btn btn-primary cart-trigger"
+            aria-label="Open shopping bag"
+          >
+            <span>Bag</span>
+            <span id="cart-count" class="cart-badge">0</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content" class="site-main" tabindex="-1">
+      <div class="container loading-state">
+        <p>Loading catalog…</p>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <p class="footer-brand">Kestrel Supply</p>
+          <p class="footer-note">
+            Machined desk tools, ceramics, carry, and lighting. Free shipping over $120.
+          </p>
+        </div>
+        <div class="footer-meta">
+          <a href="/" data-nav="/">Catalog</a>
+          <a href="/orders" data-nav="/orders">Order history</a>
+          <a href="/checkout" data-nav="/checkout">Checkout</a>
+        </div>
+      </div>
+    </footer>
+
+    <div id="cart-backdrop" class="drawer-backdrop" hidden></div>
+    <aside
+      id="cart-drawer"
+      class="cart-drawer"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="cart-drawer-title"
+      hidden
+    >
+      <div class="drawer-header">
+        <h2 id="cart-drawer-title">Your bag</h2>
+        <button
+          type="button"
+          id="cart-close-btn"
+          class="icon-btn"
+          aria-label="Close bag"
+        >
+          &times;
+        </button>
+      </div>
+      <div id="cart-shipping-bar" class="shipping-bar"></div>
+      <div id="cart-items-container" class="drawer-body"></div>
+      <div id="cart-footer" class="drawer-footer"></div>
+    </aside>
+
+    <div id="auth-backdrop" class="modal-backdrop" hidden></div>
+    <div
+      id="auth-modal"
+      class="modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="auth-modal-title"
+      hidden
+    >
+      <div class="modal-header">
+        <h2 id="auth-modal-title">Sign in</h2>
+        <button
+          type="button"
+          id="auth-close-btn"
+          class="icon-btn"
+          aria-label="Close sign in dialog"
+        >
+          &times;
+        </button>
+      </div>
+
+      <div class="auth-tabs" role="tablist">
+        <button
+          type="button"
+          class="auth-tab is-active"
+          data-auth-tab="login"
+          role="tab"
+          aria-selected="true"
+        >
+          Sign in
+        </button>
+        <button
+          type="button"
+          class="auth-tab"
+          data-auth-tab="register"
+          role="tab"
+          aria-selected="false"
+        >
+          Create account
+        </button>
+      </div>
+
+      <form id="auth-form" class="auth-form" novalidate>
+        <div id="auth-name-group" class="form-group" hidden>
+          <label for="auth-name">Full name</label>
+          <input
+            id="auth-name"
+            name="fullName"
+            type="text"
+            autocomplete="name"
+            placeholder="Alex Rivera"
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="auth-email">Email</label>
+          <input
+            id="auth-email"
+            name="email"
+            type="email"
+            autocomplete="email"
+            placeholder="alex@example.com"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="auth-password">Password</label>
+          <input
+            id="auth-password"
+            name="password"
+            type="password"
+            autocomplete="current-password"
+            placeholder="At least 8 characters"
+            required
+          />
+        </div>
+
+        <p id="auth-error" class="form-error" role="alert" hidden></p>
+
+        <button type="submit" id="auth-submit-btn" class="btn btn-primary btn-block">
+          Sign in
+        </button>
+      </form>
+    </div>
+
+    <div id="toast-region" class="toast-region" aria-live="polite" aria-atomic="true"></div>
+
+    <script type="module" src="/js/app.js"></script>
+  </body>
+</html>
