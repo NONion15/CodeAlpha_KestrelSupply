@@ -1,10 +1,4 @@
 {
-  "version": 2,
-  "outputDirectory": "public",
-  "rewrites": [
-    { "source": "/api/(.*)", "destination": "/api/index.mjs" },
-    { "source": "/((?!api/|css/|js/|images/|favicon\\.ico).*)", "destination": "/index.html" }
-  ],
   "headers": [
     {
       "source": "/api/(.*)",
